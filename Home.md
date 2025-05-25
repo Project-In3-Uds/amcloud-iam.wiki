@@ -37,10 +37,6 @@ amcloud-iam/
 │   │   │   ├── repository/
 │   │   │   │   ├── UserRepository.java
 │   │   │   │   ├── RoleRepository.java
-│   │   │   ├── security/
-│   │   │   │   ├── JwtAuthenticationFilter.java
-│   │   │   │   ├── JwtUtil.java
-│   │   │   │   └── CustomUserDetailsService.java
 │   │   │   ├── service/
 │   │   │   │   ├── AuthService.java
 │   │   │   │   └── UserService.java
