@@ -1,15 +1,13 @@
 Welcome to the amcloud-iam wiki!
 # Documentation Complète — amcloud-iam
 
-Ce document présente l’architecture, la structure des fichiers, la configuration, le lancement, la sécurité et les bonnes pratiques pour le service **amcloud-iam** (authentification et gestion des utilisateurs) ainsi que la prise en compte d’un **frontend** à venir.
+Ce document présente l’architecture, la structure des fichiers, la configuration, le lancement, la sécurité et les bonnes pratiques pour le service **amcloud-iam** (authentification et gestion des utilisateurs).
 
 ---
 
 ## 1. Présentation générale
 
 `amcloud-iam` est un microservice Java Spring Boot dédié à l’authentification, à la gestion des utilisateurs et des rôles, ainsi qu’à la délivrance de tokens JWT pour la sécurisation des autres services de la plateforme.
-
-Le dépôt est prévu pour accueillir également un **frontend** (ex : React, Angular, Vue…) dans un dossier dédié, facilitant la gestion des interfaces web pour les opérations IAM.
 
 ---
 
@@ -88,7 +86,7 @@ amcloud-iam/
    ./mvnw clean install
    ./mvnw spring-boot:run
    ```
-   - L’API est accessible sur [http://localhost:8082](http://localhost:8082) par défaut.
+   - L’API est accessible sur [http://localhost:8081](http://localhost:8081) par défaut et variable selon le besoin de l'utilsateur.
 
 ---
 
@@ -142,7 +140,7 @@ Content-Type: application/json
 ## 7. Lancement des tests backend
 
 ```bash
-./mvnw test
+mvn test
 ```
 
 ---
@@ -150,7 +148,7 @@ Content-Type: application/json
 ## 8. Construction Docker du backend (optionnel)
 
 ```bash
-./mvnw clean package
+mvn clean package
 docker build -t amcloud-iam-backend .
 ```
 
